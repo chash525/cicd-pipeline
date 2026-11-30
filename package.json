@@ -1,0 +1,10 @@
+{
+  "name": "akops-cicd-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "node --check app/server.js && node --check app/prices.js",
+    "test": "node --test",
+    "start": "node app/server.js"
+  }
+}
